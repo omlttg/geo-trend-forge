@@ -1,0 +1,60 @@
+# ==========================================
+# Internal Business Assets & Governance Docs
+# (Do NOT make public - Private Company Assets)
+# ==========================================
+AGENT.md
+agent.md
+ARCHITECTURE.md
+HANDOFF.md
+docs/manager_logs/
+
+# ==========================================
+# Security & Credentials (Secrets & Keys)
+# ==========================================
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+credentials.json
+service_account.json
+secrets.json
+*.secret
+*.token
+
+# ==========================================
+# Python & Virtual Environments
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+ENV/
+.pytest_cache/
+.coverage
+htmlcov/
+*.coverage.*
+
+# ==========================================
+# Local Scraped Data & Output Artifacts
+# ==========================================
+data/
+output/
+logs/
+*.log
+*.tmp
+
+# ==========================================
+# IDE & System Files
+# ==========================================
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
